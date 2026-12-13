@@ -6,6 +6,7 @@ require 'ostruct'
 
 RSpec.describe SnFoil::CRUD::DestroyContext do
   include_context 'with fake policy'
+
   let(:including_class) { DestroyContextClass.clone }
 
   let(:instance) { including_class.new(entity: entity) }

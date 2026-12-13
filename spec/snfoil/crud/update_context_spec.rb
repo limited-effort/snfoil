@@ -5,6 +5,7 @@ require_relative '../shared_contexts'
 
 RSpec.describe SnFoil::CRUD::UpdateContext do
   include_context 'with fake policy'
+
   let(:including_class) { UpdateContextClass.clone }
 
   let(:instance) { including_class.new(entity: entity) }
