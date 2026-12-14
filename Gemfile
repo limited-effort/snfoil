@@ -10,6 +10,7 @@ group :development, :test do
   gem 'debug', '~> 1.11'
   gem 'dry-struct', '~> 1.8'
   gem 'fasterer', '~> 0.11.0'
+  gem 'ostruct', '~> 0.6'
   gem 'rake', '~> 13.4'
   gem 'rspec', '~> 3.13'
   gem 'rubocop', '~> 1.93'
